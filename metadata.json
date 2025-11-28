@@ -1,0 +1,5 @@
+{
+  "name": "FIS SX XML Converter",
+  "description": "A tool to convert Excel spreadsheets into FIS-compliant XML results files for Ski Cross, featuring AI-powered column mapping.",
+  "requestFramePermissions": []
+}
